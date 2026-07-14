@@ -28,6 +28,29 @@
 + PREPARED BY : Poorvaa Sri B
 ```
 
+### AT A GLANCE
+
+| 🎓 Graduate | 🧪 Internships | 🏆 Hackathon | 🎯 CTF | 📊 Rank |
+|:---:|:---:|:---:|:---:|:---:|
+| B.Tech CSE (Cybersecurity & IoT), 2026 | 5 completed | HackIITK 2026 Finalist | picoCTF — 53 challenges solved | TryHackMe — Top 40% |
+
+---
+
+## `$ cat verified_credentials.log`
+
+*Real accounts, real numbers — not styling.*
+
+<div align="center">
+
+<img src="https://tryhackme-badges.s3.amazonaws.com/PoorvaaSri.png" alt="TryHackMe Badge" height="90"/>
+
+[![picoCTF](https://img.shields.io/badge/picoCTF-53_Challenges_Completed-0a0a0c?style=for-the-badge&labelColor=0a0a0c&color=ff3131)](https://picoctf.org/)
+[![Bugcrowd](https://img.shields.io/badge/Bugcrowd-Active_Researcher-0a0a0c?style=for-the-badge&labelColor=0a0a0c&color=00e0e0)](https://bugcrowd.com/)
+
+<sub>picoCTF and Bugcrowd badges link to the platform homepage — swap in your exact profile URL once you confirm it's set to public.</sub>
+
+</div>
+
 ---
 
 ## `$ whoami --verbose`
@@ -268,18 +291,11 @@ Superpower  : Turning one OWASP Top 10 entry into a full exploit chain — then 
 
 ## `$ github --stats --deep-scan`
 
+*Self-hosted — pulled straight from GitHub's API by an Action in this repo, not a third-party server. Refreshes daily, so it doesn't go down when a shared free service gets rate-limited.*
+
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=poorvaasri&show_icons=true&theme=dark&hide_border=true&bg_color=0a0a0c&title_color=FF3131&icon_color=00E0E0&text_color=c9c9cf" width="48%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=poorvaasri&layout=compact&theme=dark&hide_border=true&bg_color=0a0a0c&title_color=FF3131&text_color=c9c9cf" width="48%"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=poorvaasri&theme=dark&hide_border=true&background=0a0a0c&stroke=FF3131&ring=00E0E0&fire=FF3131&currStreakLabel=00E0E0" width="60%"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=poorvaasri&theme=react-dark&hide_border=true&bg_color=0a0a0c&color=00E0E0&line=FF3131&point=FF3131&area=true&area_color=FF3131" width="90%"/>
+<img src="assets/stats.svg" width="90%"/>
 
 </div>
 
