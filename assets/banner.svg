@@ -1,1 +1,87 @@
+<svg width="900" height="230" viewBox="0 0 900 230" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bgGrad" cx="30%" cy="40%" r="90%">
+      <stop offset="0%" stop-color="#141414"/>
+      <stop offset="45%" stop-color="#0d0d0f"/>
+      <stop offset="100%" stop-color="#050506"/>
+    </radialGradient>
+    <linearGradient id="edgeGlowRed" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff3131" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ff3131" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#ff3131" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="scanGrad" cx="0%" cy="0%" r="100%">
+      <stop offset="0%" stop-color="#ff3131" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#ff3131" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ff3131" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glowCyan" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
 
+  <rect width="900" height="230" fill="url(#bgGrad)"/>
+  <rect x="1" y="1" width="898" height="228" fill="none" stroke="#1e1e22" stroke-width="1"/>
+  <rect x="0" y="0" width="900" height="3" fill="url(#edgeGlowRed)"/>
+  <rect x="0" y="227" width="900" height="3" fill="url(#edgeGlowRed)"/>
+
+  <!-- grid -->
+  <g stroke="#1a1a1e" stroke-width="1">
+    <line x1="0" y1="57" x2="900" y2="57"/>
+    <line x1="0" y1="114" x2="900" y2="114"/>
+    <line x1="0" y1="171" x2="900" y2="171"/>
+    <line x1="150" y1="0" x2="150" y2="230"/>
+    <line x1="300" y1="0" x2="300" y2="230"/>
+    <line x1="450" y1="0" x2="450" y2="230"/>
+    <line x1="600" y1="0" x2="600" y2="230"/>
+    <line x1="750" y1="0" x2="750" y2="230"/>
+  </g>
+
+  <!-- radar sweep, top-left origin -->
+  <g transform="translate(60,55)">
+    <circle r="3" fill="#ff3131"/>
+    <g>
+      <path d="M0 0 L 0 -170 A170 170 0 0 1 60 -158 Z" fill="url(#scanGrad)">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="4s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <circle r="40" fill="none" stroke="#2a2a2e" stroke-width="1"/>
+    <circle r="80" fill="none" stroke="#2a2a2e" stroke-width="1"/>
+    <circle r="120" fill="none" stroke="#2a2a2e" stroke-width="1"/>
+  </g>
+
+  <!-- blinking status dot -->
+  <circle cx="820" cy="34" r="5" fill="#00e0e0" filter="url(#glowCyan)">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="835" y="38" font-family="monospace" font-size="12" fill="#00e0e0">LIVE</text>
+
+  <!-- main title -->
+  <text x="215" y="105" font-family="'Space Mono', 'Courier New', monospace" font-size="46" font-weight="700" fill="#ff3131" filter="url(#glow)" letter-spacing="2">
+    POORVAA SRI B
+  </text>
+  <rect x="622" y="78" width="4" height="34" fill="#ff3131" filter="url(#glow)">
+    <animate attributeName="opacity" values="1;1;0;0" dur="1s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- subtitle -->
+  <text x="217" y="140" font-family="monospace" font-size="17" fill="#00d0d0" letter-spacing="1" filter="url(#glowCyan)">
+    CYBERSECURITY GRADUATE  //  OFFENSIVE SECURITY RESEARCHER
+  </text>
+
+  <!-- report tag line -->
+  <text x="217" y="168" font-family="monospace" font-size="12" fill="#6f6f76" letter-spacing="1">
+    ENGAGEMENT_FOCUS: 80% OFFENSE · 20% DEFENSE   |   STATUS: SCANNING FOR OPPORTUNITIES
+  </text>
+</svg>

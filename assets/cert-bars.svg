@@ -1,0 +1,72 @@
+<svg width="760" height="325" viewBox="0 0 760 325" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="barRed" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff3131"/>
+      <stop offset="100%" stop-color="#ff7a3d"/>
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00b8b8"/>
+      <stop offset="100%" stop-color="#00e0e0"/>
+    </linearGradient>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="760" height="325" fill="#0a0a0c"/>
+  <rect x="0.5" y="0.5" width="759" height="324" fill="none" stroke="#1e1e22"/>
+
+  <!-- header -->
+  <text x="20" y="28" font-family="monospace" font-size="13" fill="#6f6f76">$ progress --certifications --live</text>
+
+  <!-- Row template repeated -->
+  <!-- 1 -->
+  <text x="20" y="60" font-family="monospace" font-size="13" fill="#c9c9cf">Python for Beginners — Great Learning</text>
+  <rect x="20" y="68" width="480" height="10" rx="5" fill="#1c1c20"/>
+  <rect x="20" y="68" width="0" height="10" rx="5" fill="url(#barCyan)" filter="url(#softGlow)">
+    <animate attributeName="width" from="0" to="480" dur="1.2s" begin="0.1s" fill="freeze"/>
+  </rect>
+  <text x="510" y="77" font-family="monospace" font-size="12" fill="#00e0e0">100%</text>
+
+  <!-- 2 -->
+  <text x="20" y="103" font-family="monospace" font-size="13" fill="#c9c9cf">Linux Tutorial — Great Learning</text>
+  <rect x="20" y="111" width="480" height="10" rx="5" fill="#1c1c20"/>
+  <rect x="20" y="111" width="0" height="10" rx="5" fill="url(#barCyan)" filter="url(#softGlow)">
+    <animate attributeName="width" from="0" to="480" dur="1.2s" begin="0.25s" fill="freeze"/>
+  </rect>
+  <text x="510" y="120" font-family="monospace" font-size="12" fill="#00e0e0">100%</text>
+
+  <!-- 3 -->
+  <text x="20" y="146" font-family="monospace" font-size="13" fill="#c9c9cf">Networking Basics — Cisco Networking Academy</text>
+  <rect x="20" y="154" width="480" height="10" rx="5" fill="#1c1c20"/>
+  <rect x="20" y="154" width="0" height="10" rx="5" fill="url(#barRed)" filter="url(#softGlow)">
+    <animate attributeName="width" from="0" to="384" dur="1.2s" begin="0.4s" fill="freeze"/>
+  </rect>
+  <text x="510" y="163" font-family="monospace" font-size="12" fill="#ff7a3d">80% · in progress</text>
+
+  <!-- 4 -->
+  <text x="20" y="189" font-family="monospace" font-size="13" fill="#c9c9cf">Certified in Cybersecurity (CC) — ISC2</text>
+  <rect x="20" y="197" width="480" height="10" rx="5" fill="#1c1c20"/>
+  <rect x="20" y="197" width="0" height="10" rx="5" fill="url(#barRed)" filter="url(#softGlow)">
+    <animate attributeName="width" from="0" to="336" dur="1.2s" begin="0.55s" fill="freeze"/>
+  </rect>
+  <text x="510" y="206" font-family="monospace" font-size="12" fill="#ff7a3d">70% · in progress</text>
+
+  <!-- 5 -->
+  <text x="20" y="232" font-family="monospace" font-size="13" fill="#c9c9cf">Bug Bounty Proficiency — self-directed</text>
+  <rect x="20" y="240" width="480" height="10" rx="5" fill="#1c1c20"/>
+  <rect x="20" y="240" width="0" height="10" rx="5" fill="url(#barRed)" filter="url(#softGlow)">
+    <animate attributeName="width" from="0" to="384" dur="1.2s" begin="0.7s" fill="freeze"/>
+  </rect>
+  <text x="510" y="249" font-family="monospace" font-size="12" fill="#ff7a3d">80% · ongoing</text>
+
+  <!-- 6 -->
+  <text x="20" y="275" font-family="monospace" font-size="13" fill="#c9c9cf">Red Team Tradecraft — self-directed</text>
+  <rect x="20" y="283" width="480" height="10" rx="5" fill="#1c1c20"/>
+  <rect x="20" y="283" width="0" height="10" rx="5" fill="url(#barRed)" filter="url(#softGlow)">
+    <animate attributeName="width" from="0" to="288" dur="1.2s" begin="0.85s" fill="freeze"/>
+  </rect>
+  <text x="510" y="292" font-family="monospace" font-size="12" fill="#ff7a3d">60% · ongoing</text>
+
+  <text x="20" y="315" font-family="monospace" font-size="10" fill="#4a4a50">report auto-refreshes as certifications are completed</text>
+</svg>
