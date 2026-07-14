@@ -2,8 +2,13 @@
 
 <img src="assets/banner.svg" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&weight=700&size=20&duration=2500&pause=900&color=00E0E0&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=55&lines=%3E+VAPT+%7C+Red+Teaming+%7C+Bug+Bounty;%3E+Threat+Modeling+%7C+Detection+Engineering;%3E+status%3A+scanning+for+opportunities..." alt="Typing SVG" />
+<br/>
+<br/>
 
+<img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&weight=700&size=20&duration=2500&pause=900&color=00E0E0&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=90&lines=%3E+VAPT+%7C+Red+Teaming+%7C+Bug+Bounty;%3E+Threat+Modeling+%7C+Detection+Engineering;%3E+status%3A+scanning+for+opportunities..." alt="Typing SVG" />
+
+<br/>
+<br/>
 <br/>
 
 [![Profile Views](https://komarev.com/ghpvc/?username=poorvaasri&color=ff3131&style=for-the-badge&label=RECON+HITS)](https://github.com/poorvaasri)
@@ -32,7 +37,7 @@ Name        : Poorvaa Sri B
 Role        : Cybersecurity Graduate | Offensive Security Researcher | IoT Developer
 Location    : Chennai, Tamil Nadu, India 🇮🇳
 Education   : B.Tech CSE — Cybersecurity & IoT @ Sri Ramachandra IHER | CGPA: 9.31/10
-Engagement  : ⚔️  80% Offensive Security   🛡️  20% Defensive Security
+Engagement  : ⚔️  Offense-Led    🛡️  Defense-Aware
 Status      : Cybersecurity Researcher Intern (current) | Open to full-time roles
 Superpower  : Turning one OWASP Top 10 entry into a full exploit chain — then writing it up cleanly
 ```
@@ -189,52 +194,46 @@ Superpower  : Turning one OWASP Top 10 entry into a full exploit chain — then 
 ## `$ scope --list-arsenal`
 
 <table width="100%">
-<tr>
-<th align="center" width="50%">⚔️ OFFENSIVE ARSENAL</th>
-<th align="center" width="50%">🛡️ DEFENSIVE ARSENAL</th>
-</tr>
-<tr>
-<td valign="top">
+<tr><td>
 
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF3131?style=flat-square&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-FF3131?style=flat-square&logo=metasploit&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-FF3131?style=flat-square&logo=nmap&logoColor=white)
-![SQLmap](https://img.shields.io/badge/SQLmap-FF3131?style=flat-square&logoColor=white)
-![Nikto](https://img.shields.io/badge/Nikto-FF3131?style=flat-square&logoColor=white)
-![Hydra](https://img.shields.io/badge/Hydra-FF3131?style=flat-square&logoColor=white)
-![Kali](https://img.shields.io/badge/Kali_Linux-FF3131?style=flat-square&logo=kalilinux&logoColor=white)
+### 🎯 Offensive Security
+![VAPT](https://img.shields.io/badge/-VAPT-1c1c20?style=flat-square&color=FF3131) ![Web App Security](https://img.shields.io/badge/-Web_App_Security-1c1c20?style=flat-square&color=FF3131) ![OWASP](https://img.shields.io/badge/-OWASP_Top_10-1c1c20?style=flat-square&color=FF3131) ![Bug Bounty](https://img.shields.io/badge/-Bug_Bounty_Methodology-1c1c20?style=flat-square&color=FF3131)
 
-`VAPT · OWASP Top 10 · Bug Bounty Methodology`
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF3131?style=flat-square&logoColor=white) ![Metasploit](https://img.shields.io/badge/Metasploit-FF3131?style=flat-square&logo=metasploit&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-FF3131?style=flat-square&logo=nmap&logoColor=white) ![SQLmap](https://img.shields.io/badge/SQLmap-FF3131?style=flat-square&logoColor=white) ![Nikto](https://img.shields.io/badge/Nikto-FF3131?style=flat-square&logoColor=white) ![Hydra](https://img.shields.io/badge/Hydra-FF3131?style=flat-square&logoColor=white) ![Kali](https://img.shields.io/badge/Kali_Linux-FF3131?style=flat-square&logo=kalilinux&logoColor=white)
 
-</td>
-<td valign="top">
+</td></tr>
+<tr><td>
 
-![Wireshark](https://img.shields.io/badge/Wireshark-00B8B8?style=flat-square&logo=wireshark&logoColor=white)
-![GNS3](https://img.shields.io/badge/GNS3-00B8B8?style=flat-square&logoColor=white)
-![Packet Tracer](https://img.shields.io/badge/Packet_Tracer-00B8B8?style=flat-square&logo=cisco&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-00B8B8?style=flat-square&logo=virtualbox&logoColor=white)
-![Git](https://img.shields.io/badge/Git-00B8B8?style=flat-square&logo=git&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-00B8B8?style=flat-square&logo=raspberrypi&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00B8B8?style=flat-square&logo=arduino&logoColor=white)
+### 🛰️ Network & Defensive Security
+![Network Security](https://img.shields.io/badge/-Network_Security-1c1c20?style=flat-square&color=00E0E0) ![Traffic Analysis](https://img.shields.io/badge/-Network_Traffic_Analysis-1c1c20?style=flat-square&color=00E0E0) ![Security Docs](https://img.shields.io/badge/-Security_Documentation-1c1c20?style=flat-square&color=00E0E0) ![Zero Trust](https://img.shields.io/badge/-Zero_Trust-1c1c20?style=flat-square&color=00E0E0)
 
-`Network Traffic Analysis · Security Documentation · Zero Trust`
+![Wireshark](https://img.shields.io/badge/Wireshark-00B8B8?style=flat-square&logo=wireshark&logoColor=white) ![GNS3](https://img.shields.io/badge/GNS3-00B8B8?style=flat-square&logoColor=white) ![Packet Tracer](https://img.shields.io/badge/Packet_Tracer-00B8B8?style=flat-square&logo=cisco&logoColor=white) ![iptables](https://img.shields.io/badge/iptables-00B8B8?style=flat-square&logoColor=white)
 
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
+</td></tr>
+<tr><td>
 
-**Languages & Stack**
-![Python](https://img.shields.io/badge/Python-1c1c20?style=flat-square&logo=python&logoColor=00E0E0)
-![Java](https://img.shields.io/badge/Java-1c1c20?style=flat-square&logo=openjdk&logoColor=FF3131)
-![C](https://img.shields.io/badge/C-1c1c20?style=flat-square&logo=c&logoColor=00E0E0)
-![PHP](https://img.shields.io/badge/PHP-1c1c20?style=flat-square&logo=php&logoColor=FF3131)
-![JavaScript](https://img.shields.io/badge/JavaScript-1c1c20?style=flat-square&logo=javascript&logoColor=00E0E0)
-![MySQL](https://img.shields.io/badge/MySQL-1c1c20?style=flat-square&logo=mysql&logoColor=FF3131)
-![Linux](https://img.shields.io/badge/Linux-1c1c20?style=flat-square&logo=linux&logoColor=00E0E0)
+### 💻 Programming Languages
+![Python](https://img.shields.io/badge/Python-1c1c20?style=flat-square&logo=python&logoColor=FFB020&color=1c1c20) ![Java](https://img.shields.io/badge/Java-1c1c20?style=flat-square&logo=openjdk&logoColor=FFB020) ![C](https://img.shields.io/badge/C-1c1c20?style=flat-square&logo=c&logoColor=FFB020)
 
-</td>
-</tr>
+</td></tr>
+<tr><td>
+
+### 🌐 Web Development
+![HTML](https://img.shields.io/badge/HTML5-1c1c20?style=flat-square&logo=html5&logoColor=B388FF) ![CSS](https://img.shields.io/badge/CSS3-1c1c20?style=flat-square&logo=css3&logoColor=B388FF) ![JavaScript](https://img.shields.io/badge/JavaScript-1c1c20?style=flat-square&logo=javascript&logoColor=B388FF) ![PHP](https://img.shields.io/badge/PHP-1c1c20?style=flat-square&logo=php&logoColor=B388FF)
+
+</td></tr>
+<tr><td>
+
+### 🗄️ Databases & Operating Systems
+![MySQL](https://img.shields.io/badge/MySQL-1c1c20?style=flat-square&logo=mysql&logoColor=7CFC7C) ![Linux](https://img.shields.io/badge/Linux-1c1c20?style=flat-square&logo=linux&logoColor=7CFC7C) ![Windows](https://img.shields.io/badge/Windows-1c1c20?style=flat-square&logo=windows&logoColor=7CFC7C)
+
+</td></tr>
+<tr><td>
+
+### 🧰 Hardware & Dev Tools
+![Git](https://img.shields.io/badge/Git-1c1c20?style=flat-square&logo=git&logoColor=8FA8C4) ![VirtualBox](https://img.shields.io/badge/VirtualBox-1c1c20?style=flat-square&logo=virtualbox&logoColor=8FA8C4) ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-1c1c20?style=flat-square&logo=raspberrypi&logoColor=8FA8C4) ![Arduino](https://img.shields.io/badge/Arduino-1c1c20?style=flat-square&logo=arduino&logoColor=8FA8C4)
+
+</td></tr>
 </table>
 
 ---
@@ -274,7 +273,25 @@ Superpower  : Turning one OWASP Top 10 entry into a full exploit chain — then 
 <img src="https://github-readme-stats.vercel.app/api?username=poorvaasri&show_icons=true&theme=dark&hide_border=true&bg_color=0a0a0c&title_color=FF3131&icon_color=00E0E0&text_color=c9c9cf" width="48%"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=poorvaasri&layout=compact&theme=dark&hide_border=true&bg_color=0a0a0c&title_color=FF3131&text_color=c9c9cf" width="48%"/>
 
+<br/>
+
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=poorvaasri&theme=dark&hide_border=true&background=0a0a0c&stroke=FF3131&ring=00E0E0&fire=FF3131&currStreakLabel=00E0E0" width="60%"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=poorvaasri&theme=react-dark&hide_border=true&bg_color=0a0a0c&color=00E0E0&line=FF3131&point=FF3131&area=true&area_color=FF3131" width="90%"/>
+
+</div>
+
+---
+
+## `$ ./run-snake.sh`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/poorvaasri/poorvaasri/output/scan-dark.svg" width="100%"/>
+
+<sub>animated from real commit history — recolored to this report's palette instead of the default green</sub>
 
 </div>
 
@@ -307,7 +324,5 @@ Superpower  : Turning one OWASP Top 10 entry into a full exploit chain — then 
 <div align="center">
 
 <sub>this profile is a live report — findings update as the engagement continues.</sub>
-<br/>
-<img src="https://raw.githubusercontent.com/poorvaasri/poorvaasri/output/scan-dark.svg" width="100%"/>
 
 </div>
